@@ -1,0 +1,8 @@
+default_provider = "protonpass-adc"
+
+[providers.protonpass-adc]
+type = "proton-pass"
+vault = "ADC"
+
+[secrets]
+RENDER_API_KEY = { value = "pass://ADC/Render API key - swap-shift-api/note", provider = "protonpass-adc" }
