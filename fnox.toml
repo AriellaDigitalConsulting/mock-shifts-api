@@ -2,7 +2,7 @@ default_provider = "protonpass-adc"
 
 [providers.protonpass-adc]
 type = "proton-pass"
-vault = "ADC"
+vault = "ADC Engineering"
 
 [secrets]
-RENDER_API_KEY = { value = "pass://ADC/Render API key - swap-shift-api/note", provider = "protonpass-adc" }
+RENDER_API_KEY = { value = "pass://ADC Engineering/Render API key - swap-shift-api/password", provider = "protonpass-adc" }
